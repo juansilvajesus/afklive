@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist2/
+out/
+release/
+.env
+.env.local
+*.log
+.DS_Store
+.wincodesign/
+.icon-test*/
+.build-out/
+updates/
+*.p12
+*.pfx
+*.pem
+*.key
